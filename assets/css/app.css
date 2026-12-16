@@ -1,45 +1,208 @@
 * {
-    margin: 0;
+    /* margin: 0;
     padding: 0;
-    border: 0;
+    border: 0; */
+    box-sizing: border-box;
+
 }
 
 body {
-    background-image: url('../images/bg-lg-3.jpg');
+    background-image: url('../images/background.jpg');
     background-size: cover;
+    margin: 5% 5% 1%;
+}
+header {
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center;
+    /* background: rgba(255, 255, 255, 0.75); */
+    background: linear-gradient(
+        90deg,
+        rgba(255, 255, 255, 0.774),
+        rgba(255, 255, 255, .4)
+    );
+    backdrop-filter: blur(5px);
+
+    border-radius: 20px;
+    margin: 20px;
+    padding: 20px 40px;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
 }
 
-#logo {
-    width: 15%; 
-    display: block;
-    margin: auto;
+header section {
+    width: 50%;
 }
+
+header section:last-child {
+    text-align: right;
+}
+
+header section:first-child{
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+header section img{
+    /* background: none; */
+    /* align-items: center;
+    justify-content: center; */
+    width: 18%; 
+
+}
+
 
 h1 {
     font-family: 'Lobster Two', sans-serif; 
     text-align: center; 
-    font-size: 8em;
+    font-size: 5rem;
     margin: 0;
-    color: #A270F4;
+    /* color: #A270F4; */
+    color: #7054e8;
+    display: inline;
+    margin: 0;
+    padding: 0;
+    border: 0; 
 }
+
+
+#add-note-btn {
+    background-color: #552A98;
+    /*  */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1.2rem;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    /* width: 10; */
+}
+
+#add-note-btn:hover {
+    /* background-color: #3C2A55;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1); */
+    
+    transform: translateY(-4px);
+    background: linear-gradient(
+        135deg,
+        #805FFF,
+        #682EC9
+    );
+
+    box-shadow: 0 10px 25px rgba(84, 37, 168, 0.4);
+
+}
+
+
+
+.search-and-filter-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+
+    margin: 25px auto;
+    width: 95%;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    flex: 1;
+    padding: 15px 25px;
+
+    /* background-color: rgba(255, 255, 255, 0.8); */
+
+    background: linear-gradient(
+        90deg,
+        rgba(255, 255, 255, 0.774),
+        rgba(255, 255, 255, .4)
+    );
+    backdrop-filter: blur(5px);
+
+    border: 2px solid rgba(167, 139, 250, 0.3);
+    border-radius: 50px;
+
+    transition: 0.3s;
+}
+
+.search-box input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+
+    font-size: 16px;
+    color: #25245B;
+}
+
+.search-box:focus-within {
+    border-color: #7054E8;
+    box-shadow: 0 0 10px rgba(112, 84, 232, 0.2);
+}
+
+.filter-box {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 15px 20px;
+
+    background-color: rgba(255, 255, 255, 0.85);
+    border: 2px solid rgba(167, 139, 250, 0.3);
+    border-radius: 50px;
+
+    color: #35246B;
+}
+
+.filter-box select {
+    appearance: none;
+    border: none;
+    outline: none;
+    background: transparent;
+
+    font-size: 16px;
+    font-weight: bold;
+    color: #25245B;
+
+    cursor: pointer;
+}
+
+
 
 .notes-container {
     display: flex; 
-    justify-content: space-around; 
+    justify-content: space-between; 
     flex-wrap: wrap; 
-    gap: 10px;
+    gap: 8px;
     padding: 10px 20px;
     margin: 20px 0;
 }
 
 .note-box {
-    padding: 10px; 
+    
     border-width: 2px; 
     border-color: rgb(79, 1, 86); 
     border-style: double; 
-    border-radius: 10px 0px 30px; 
-    width: 22%;
+    /* border-radius: 10px 0px 30px;  */
+    width: 30%;
+    background: rgba(255, 255, 255, 0.92);
+
+    border-radius: 20px;
+    padding: 20px;
+    margin: 10px;
+    box-shadow: 0 8px 25px rgba(30, 20, 80, 0.15);
+
+    backdrop-filter: blur(10px);
+
+    transition: 0.3s;
 }
+
+.note-box:hover { transform: translateY(-4px); }
 
 .note-box > div {
     display: flex;
@@ -52,6 +215,30 @@ h1 {
     color: #A270F4;
     margin: 10px 0;
 }
+/* 
+.edit-note-btn, .delete-note-btn {
+    /* background-color: #A270F4;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    font-size: 0.9rem;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease; ///
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+
+} */
+/* 
+.edit-note-btn:hover{
+     background-color: #713CE7;
+    color: white;
+    transform: scale(1.12);
+    box-shadow: 0 4px 12px rgba(113, 60, 231, 0.3);
+} */
 
 .note-desc {
     margin-top: 5px; 
@@ -61,7 +248,7 @@ h1 {
     background-size: 10px; 
     background-position: top right;
     font-family: Arial, Helvetica, sans-serif;
-    color: white;
+    /* color: white; */
 }
 
 .note-date {

@@ -12,9 +12,34 @@
 </head>
 <body>
     <header>
-        <img id="logo" src="assets/images/logo.svg">
-        <h1>Stick IT</h1>
+        <section>
+            <img id="logo" src="assets/images/logo.png" alt="Stick IT Logo">
+            <h1>Stick IT</h1>
+        </section>
+        <section><button id="add-note-btn">
+            <i class="fa-solid fa-plus"></i>
+            <span>Add Note</span>
+        </button></section>
     </header>
+    <div class="search-and-filter-container">
+        <section class="search-box">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="search" placeholder="Search your notes...">
+        </section>
+        <section class="filter-box">
+            <i class="fa-solid fa-filter"></i>
+            <select name="filter" id="filter">
+                <option value="all">All</option>
+                <option value="today">Today</option>
+                <option value="this-week">This Week</option>
+                <option value="this-month">This Month</option>
+            </select>
+            <i class="fa-solid fa-chevron-down arrow"></i>
+        </section>
+    </div>
+
+
+
     <main>
         <div class="notes-container">
             <section class="note-box">
@@ -23,8 +48,12 @@
                         <h2 class="note-title">Note Title</h2>
                     </section>
                     <section>
-                        <i class="fa-solid fa-pen-to-square fa-lg" style="color: rgb(116, 192, 252);"></i>
-                        <i class="fa-solid fa-trash fa-lg" style="color: rgb(241, 66, 97);"></i>
+                        <!-- <button class="edit-note-btn"> -->
+                            <i class="fa-solid fa-pen-to-square fa-lg" style="color: rgb(116, 192, 252);"></i>
+                        <!-- </button> -->
+                        <!-- <button class="delete-note-btn"> -->
+                            <i class="fa-solid fa-trash fa-lg" style="color: rgb(241, 66, 97);"></i>
+                        <!-- </button> -->
                     </section>
                 </div>
                 <p class="note-desc">Note Description Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur dicta et ipsam ratione. Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsam magnam, rem fugiat repellendus maiores consectetur commodi non. Ut, tempore, quis sequi alias beatae reprehenderit, optio rerum laborum consequatur repellat repellendus?</p>
